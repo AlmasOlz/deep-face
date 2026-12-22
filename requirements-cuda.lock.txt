@@ -62,7 +62,7 @@ pydantic==2.14.3
 pydantic_core==2.50.4
 Pygments==2.21.0
 pygrabber==0.2
-pyparsing==3.3.3
+pyparsing==3.3.4
 PySide6==6.12.0
 PySide6_Addons==6.12.0
 PySide6_Essentials==6.12.0
